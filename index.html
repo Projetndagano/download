@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="VickyWork - Services professionnels de qualité" name="description"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<title>VickyWork</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="icon" href="LOGOS.png">
+<link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,500;1,600;1,700;1,800;1,900&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<!-- AOS JS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .gradient-bg {
+            background-color: #0056b3;
+            background: repeating-linear-gradient(
+                30deg,
+                #0056b3,
+                black
+            );
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .hover-scale {
+            transition: transform 0.3s ease;
+        }
+        .hover-scale:hover {
+            transform: scale(1.05);
+        }
+
+        /* Fade-in and Fade-out animations for the rotating text */
+        .fade-out {
+            opacity: 0;
+            transition: opacity 1.5s ease-out;
+        }
+        .fade-in {
+            opacity: 1;
+            transition: opacity 1.5s ease-in;
+        }
+
+
+        /* Enhanced responsive utilities */
+        @media (max-width: 640px) {
+            .hover-scale:hover {
+                transform: none; /* Disable hover effects on touch devices */
+            }
+        }
+
+        /* Smooth transitions for all interactive elements */
+        * {
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Better touch targets */
+        button, a, select {
+            min-height: 44px;
+            min-width: 44px;
+        }
+
+        /* Whatsapp Icon */
+        .whatsapp-icon {
+            position: fixed;
+            right: 15px;
+            bottom: 20px;
+            width: 60px;
+            height: 60px;
+            background-color: #25D366;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+            z-index: 1000;
+        }
+        .whatsapp-icon:hover {
+            transform: scale(1.1);
+        }
+        .whatsapp-icon img {
+            width: 35px;
+            height: 35px;
+        }
+        #image{
+          height:max-content;
+        
+        }
+
+    </style>
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T7RRBXP3TS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-T7RRBXP3TS');
+</script>
+
+<body class="bg-gray-50">
+<header id="main-header" class="bg-transparent fixed w-full top-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-3 sm:px-4 lg:px-8">
+        <div class="flex justify-between items-center py-1 sm:py-1">
+            <div class="flex items-center ml-4" id="image">
+   
+       <img src="LOGOS.png" alt="Company Logo" class="w-20 h-20 sm:w-24 sm:h-24 object-cover bg-gray-100 rounded-full">
+
+  
+</div>
+            <nav class="hidden lg:flex space-x-6 xl:space-x-8">
+                <a class="text-white hover:text-blue-600 font-medium transition-colors duration-300 whitespace-nowrap" data-key="home" href="#accueil">Accueil</a>
+                <a class="text-white hover:text-blue-600 font-medium transition-colors duration-300 whitespace-nowrap" data-key="about" href="#qui-sommes-nous">Qui sommes-nous</a>
+                <a class="text-white hover:text-blue-600 font-medium transition-colors duration-300 whitespace-nowrap" data-key="ourProjects" href="#nos-projets">Nos projets</a>
+                <a class="text-white hover:text-blue-600 font-medium transition-colors duration-300 whitespace-nowrap" data-key="team" href="#equipe">Notre équipe</a>
+                <a class="text-white hover:text-blue-600 font-medium transition-colors duration-300 whitespace-nowrap" data-key="contact" href="#contact">Contact</a>
+                <a class="bg-gradient-to-r from-blue-500 to-blue-600 text-white px-3 py-2 xl:px-4 rounded-lg hover-scale hover:shadow-lg transition-all duration-300 whitespace-nowrap text-sm xl:text-base" data-key="supporter" href="donner.html">Soutenez-Nous</a>
+            </nav>
+            <div class="flex items-center space-x-2 sm:space-x-4">
+                <div class="hidden sm:block">
+                    <select class="bg-gray-100 border border-gray-300 rounded-lg px-2 py-2 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 w-auto" id="desktop-lang-select">
+                        <option value="fr">🇫🇷 FR</option>
+                        <option value="en">🇺🇸 EN</option>
+                        <option value="es">🇪🇸 ES</option>
+                    </select>
+                </div>
+                <button class="lg:hidden p-2 rounded-lg text-gray-100 transition-colors duration-300 flex-shrink-0" id="mobile-menu-btn">
+                    <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+    <div class="lg:hidden bg-white border-t border-gray-200 hidden shadow-lg" id="mobile-menu">
+        <div class="px-4 py-3 space-y-1 max-h-96 overflow-y-auto">
+            <a class="block py-3 px-2 text-gray-700 hover:text-blue-600 hover:bg-blue-50 font-medium rounded-lg transition-all duration-300" data-key="home" href="#accueil">Accueil</a>
+            <a class="block py-3 px-2 text-gray-700 hover:text-blue-600 hover:bg-blue-50 font-medium rounded-lg transition-all duration-300" data-key="about" href="#qui-sommes-nous">Qui sommes-nous</a>
+            <a class="block py-3 px-2 text-gray-700 hover:text-blue-600 hover:bg-blue-50 font-medium rounded-lg transition-all duration-300" data-key="ourProjects" href="#nos-projets">Nos projets</a>
+            <a class="block py-3 px-2 text-gray-700 hover:text-blue-600 hover:bg-blue-50 font-medium rounded-lg transition-all duration-300" data-key="team" href="#equipe">Notre équipe</a>
+            <a class="block py-3 px-2 text-gray-700 hover:text-blue-600 hover:bg-blue-50 font-medium rounded-lg transition-all duration-300" data-key="contact" href="#contact">Contact</a>
+            <a class="block py-3 px-2 text-blue-600 hover:bg-blue-50 font-medium rounded-lg transition-all duration-300" data-key="supporter" href="donner.html">Soutenez-Nous</a>
+            <div class="sm:hidden pt-2 border-t border-gray-200 mt-2">
+                <select class="w-full bg-gray-100 border border-gray-300 rounded-lg px-3 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" id="mobile-lang-select">
+                    <option value="fr">🇫🇷 Français</option>
+                    <option value="en">🇺🇸 English</option>
+                    <option value="es">🇪🇸 Español</option>
+                </select>
+            </div>
+        </div>
+    </div>
+</header>
+<section class="gradient-bg min-h-screen flex items-center justify-center pt-16 sm:pt-20" id="accueil">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="fade-up" data-aos-duration="1300" data-aos-easing="ease-in-out" data-aos-delay="200" data-aos-once="true">
+<div>
+<h1 class="text-3xl xs:text-4xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 sm:mb-6 leading-tight px-2" data-key="heroTitle" fa>
+                    Bienvenue sur le site officiel de
+                    <span class="text-gradient block sm:inline mt-2 sm:mt-0">VickyWork</span>
+</h1>
+<p class="text-base sm:text-lg md:text-xl lg:text-2xl text-white mb-6 sm:mb-8 max-w-4xl mx-auto leading-relaxed px-4 text-center transition-opacity duration-500" data-key="heroSubtitle" id="rotating-text">
+    Explorez, Découvrez, <span class="font-bold text-yellow-300">Appréciez</span> nos services
+</p>
+<div class="flex flex-col sm:flex-row gap-4 sm:gap-4 justify-center items-center px-4">
+<a class="w-auto sm:w-auto bg-gray-100 text-blue-600 px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-semibold text-base sm:text-lg hover-scale hover:shadow-xl transition-all duration-300 text-center" data-key="discoverServices" href="#services">
+                        Découvrez nos services
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<section class="py-12 sm:py-16 lg:py-20 bg-gradient-to-br from-gray-50 to-blue-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" data-aos="fade-right" data-aos-duration="1300" data-aos-easing="ease-in-out" data-aos-delay="200" data-aos-once="true">
+<div class="text-center mb-8 sm:mb-12">
+<h2 class="text-3xl sm:text-3xl lg:text-4xl font-bold text-gray-800 mb-4 px-4" data-key="videoTitle">Découvrez VickyWork en Vidéo</h2>
+
+</div>
+<div class="max-w-4xl mx-auto" >
+<div class="relative bg-white rounded-2xl shadow-2xl overflow-hidden hover-scale">
+<div class="relative aspect-video bg-gradient-to-br from-blue-900 to-purple-900">
+<div class="absolute inset-0 flex items-center justify-center cursor-pointer transition-opacity duration-500 hover:opacity-90" id="video-placeholder">
+<div class="text-center">
+<div class="w-20 h-20 sm:w-24 sm:h-24 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4 hover:bg-opacity-30 transition-all duration-300">
+<svg class="w-8 h-8 sm:w-10 sm:h-10 text-white ml-1" fill="currentColor" viewbox="0 0 24 24">
+<path d="M8 5v14l11-7z"></path>
+</svg>
+</div>
+<p class="text-white text-lg sm:text-xl font-semibold mb-2" data-key="videoPlaceholderTitle">Vidéo de présentation</p>
+<p class="text-white text-sm sm:text-base opacity-90" data-key="videoPlaceholderSubtitle">Cliquez pour ouvrir</p>
+</div>
+</div>
+<video class="w-full h-full object-cover" controls="" id="presentation-video" poster="https://via.placeholder.com/1280x720.png?text=VickyWork+Video+Poster" preload="metadata" style="display: none;">
+<source src="video.mp4" type="video/mp4"/>
+                            Your browser does not support video playback.
+                        </video>
+</div>
+<div class="p-6 sm:p-8">
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 text-center">
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-12 sm:py-16 lg:py-20 bg-white" id="qui-sommes-nous">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
+<div class="order-2 lg:order-1" data-aos="fade-up" data-aos-duration="1300" data-aos-easing="ease-in-out" data-aos-delay="200" data-aos-once="true">
+<h2 class="text-3xl sm:text-3xl lg:text-4xl font-bold text-gray-800 mb-6" data-key="aboutTitle">Qui sommes-nous</h2>
+<p class="text-base sm:text-lg text-gray-600 mb-6 leading-relaxed" data-key="aboutDesc1">
+                        VickyWork est une fondation spécialisée dans le développement et la diffusion de solutions éducatives innovantes. Sa mission est de promouvoir un apprentissage accessible et de qualité en proposant des logiciels pédagogiques couvrant divers domaines (sciences, langues, mathématiques, développement personnel, etc.), adaptés aux apprenants comme aux formateurs et qui sont en cours de développement pour couvrir de plus en plus des besoins.
+                    </p>
+<br/>
+<p class="text-base sm:text-lg text-gray-600 mb-6 leading-relaxed" data-key="aboutDesc2">
+                        La fondation organise également des sessions de formation, des ateliers pratiques et des séminaires, visant à renforcer les compétences des individus et à favoriser leur insertion socioprofessionnelle. Ces activités sont conçues pour répondre spécifiquement aux besoins des jeunes, des adultes, des enseignants et des professionnels en reconversion.
+                    </p>
+<br/>
+<p class="text-base sm:text-lg text-gray-600 mb-8 leading-relaxed" data-key="aboutDesc3">
+                        En plaçant les technologies éducatives au cœur de son action, VickyWork œuvre pour une éducation inclusive, interactive et tournée vers les défis du monde contemporain.
+                    </p>
+</div>
+
+<div class="order-1 lg:order-2" data-aos="fade-up" data-aos-duration="1300" data-aos-easing="ease-in-out" data-aos-delay="200" data-aos-once="true">
+<div class="bg-gradient-to-br from-blue-50 to-purple-50 rounded-2xl p-6 sm:p-8 hover-scale hover:shadow-lg">
+  
+<h3 class="text-2xl sm:text-3xl font-bold text-gray-800 mb-4" data-key="ourVisionTitle" id="vision">Notre vision</h3>
+<p class="text-base sm:text-lg text-gray-600 leading-relaxed" data-key="ourVisionDesc">
+                            Faire naître une génération de jeunes transformateurs, autonomes et innovants, capables de changer positivement leur communauté à travers des compétences numériques, une éducation pratique et un entreprenariat responsable.
+                        </p>
+<div class="mt-6 flex items-center justify-center">
+<div class="w-24 h-24 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center">
+<svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+</svg>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-12 sm:py-16 lg:py-20 bg-gray-50" id="service" >
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-12 sm:mb-16" data-aos="fade-out" data-aos-duration="1300" data-aos-easing="ease-in-out" data-aos-delay="200" data-aos-once="true">
+<h2 class="text-3xl sm:text-3xl lg:text-4xl font-bold text-gray-800 mb-4 px-4" data-key="servicesTitle" >Nos services</h2>
+<p class="text-base sm:text-lg lg:text-xl text-gray-600 max-w-4xl mx-auto px-4 leading-relaxed mb-6" data-key="servicesSubtitle">Nos services sont en cours de développement et visent à répondre efficacement aux besoins des apprenants et formateurs dans un monde en constante évolution.</p>
+</div>
+<div class="space-y-8">
+<ol class="space-y-8">
+<li class="bg-gradient-to-br from-blue-50 to-blue-100 p-6 sm:p-8 rounded-xl hover-scale hover:shadow-xl transition-all duration-300" data-aos="fade-right" data-aos-duration="1300" data-aos-easing="ease-in-out" data-aos-delay="200" data-aos-once="true">
+<div class="w-14 h-14 sm:w-16 sm:h-16 bg-blue-500 rounded-lg flex items-center justify-center mb-4 sm:mb-6">
+<svg class="w-7 h-7 sm:w-8 sm:h-8 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<div class="text-xl sm:text-2xl font-bold text-gray-800 mb-3 sm:mb-4" data-key="developmentToolsTitle" >Développement des outils éducatifs numériques</div>
+<p class="text-sm sm:text-base text-gray-600 leading-relaxed" data-key="developmentToolsDesc">Nous travaillons également sur notre tout premier logiciel éducatif, conçu pour les mathématiques. Ce projet représente notre engagement à offrir des solutions à tous, et visant à répondre aux défis de l'apprentissage moderne.</p>
+</li>
+<li class="bg-gradient-to-br from-green-50 to-green-100 p-6 sm:p-8 rounded-xl hover-scale hover:shadow-xl transition-all duration-300" data-aos="fade-right" data-aos-duration="1300" data-aos-easing="ease-in-out" data-aos-delay="200" data-aos-once="true">
+<div class="w-14 h-14 sm:w-16 sm:h-16 bg-green-500 rounded-lg flex items-center justify-center mb-4 sm:mb-6">
+<svg class="w-7 h-7 sm:w-8 sm:h-8 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<div class="text-xl sm:text-2xl font-bold text-gray-800 mb-3 sm:mb-4" data-key="trainingTitle">Formations, ateliers et séminaires</div>
+<p class="text-sm sm:text-base text-gray-600 leading-relaxed" data-key="trainingDesc">
+                            Dans le cadre de nos activités, nous organisons: Des formations pratiques destinées à améliorer les compétences des individus.  
+                             Des ateliers thématiques pour répondre aux besoins des jeunes, adultes, enseignants et professonnels.
+                             Des séminaires interactifs sur l'éducation et le développement personnel.
+                             Ces initiatives sont conçues pour renforcer les compétences et favoriser l'insertion socio-professionnelle des bénéficiaires.
+                        </p>
+</li>
+<li class="bg-gradient-to-br from-purple-50 to-purple-100 p-6 sm:p-8 rounded-xl hover-scale hover:shadow-xl transition-all duration-300" data-aos="fade-right" data-aos-duration="1300" data-aos-easing="ease-in-out" data-aos-delay="200" data-aos-once="true">
+<div class="w-14 h-14 sm:w-16 sm:h-16 bg-purple-500 rounded-lg flex items-center justify-center mb-4 sm:mb-6">
+<svg class="w-7 h-7 sm:w-8 sm:h-8 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M21 13.25V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2h6.75M16 19.25l3 3m0 0l3-3m-3 3v-7.5M16 11H8v4h8v-4z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<div class="text-xl sm:text-2xl font-bold text-gray-800 mb-3 sm:mb-4" data-key="socioProfessionalSupportTitle">Accompagnement à l'insertion socio-professionnelle</div>
+<p class="text-sm sm:text-base text-gray-600 leading-relaxed" data-key="socioProfessionalSupportDesc">
+                            Nous œuvrons pour une éducation inclusive et interactive qui permet à nos bénéficiaires de se préparer aux défis professionnels actuels. Nos services sont pensés pour aider:
+                            Les jeunes à s'orienter et à développer leurs talents
+                            les adultes et les professionnels en reconversion à acquérir de nouvelles compétences et à se réinsérer sur le marché du travail
+                        </p>
+</li>
+</ol>
+</div>
+</div>
+</section>
+<section class="py-12 sm:py-16 lg:py-20 bg-white" id="nos-projets" data-aos="fade-in" data-aos-duration="1300" data-aos-easing="ease-in-out" data-aos-delay="200" data-aos-once="true">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-12 sm:mb-16">
+<h2 class="text-3xl sm:text-3xl lg:text-4xl font-bold text-gray-800 mb-4 px-4" data-key="ourProjectsTitle">Nos Projets</h2>
+</div>
+<div class="bg-gradient-to-r from-blue-50 to-purple-50 rounded-2xl p-6 sm:p-8 lg:p-12 mb-12 hover-scale">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+<div>
+<div class="w-full h-64 sm:h-80 bg-gradient-to-br from-blue-200 to-purple-200 rounded-xl flex items-center justify-center mb-6">
+<svg class="w-24 h-24 sm:w-32 sm:h-32 text-blue-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+</svg>
+</div>
+<p class="text-gray-600 mb-6 leading-relaxed" data-key="resolmathDescription">
+<span class="text-blue-600 font-extrabold text-xl">ResolMATH</span>, un projet en cours de développement visant à aider les écoliers, étudiants et passionnés de mathématiques à comprendre et à résoudre, étape par étape, une grande variété de problèmes mathématiques : équations, matrices, trigonométrie et bien plus encore.
+                        </p>
+<div class="bg-yellow-50 border border-yellow-200 rounded-lg p-4 mb-6">
+<div class="text-gray-700 text-sm mb-3 font-medium" data-key="resolmathNotification">
+                                Souhaitez-vous être l'un des premiers à être informés du lancement officiel de ResolMath version 1.0.0 en Septembre ?
+                            </div>
+<div class="mt-3">
+<a class="inline-block bg-gradient-to-r from-yellow-500 to-orange-500 text-white px-4 py-2 rounded-lg font-semibold hover-scale hover:shadow-lg transition-all duration-300 text-sm" data-key="clickHere" href="notification.html" style="text-decoration: none;">
+                                    Cliquez ici
+                                </a>
+</div>
+
+</div>
+
+
+</div>
+<div class="relative">
+<div class="w-full h-64 sm:h-80 bg-gradient-to-br from-blue-200 to-purple-200 rounded-xl flex items-center justify-center">
+<svg class="w-24 h-24 sm:w-32 sm:h-32 text-blue-600" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"></path>
+</svg>
+</div>
+<div class="absolute -top-2 -right-2 w-12 h-12 bg-green-400 rounded-full flex items-center justify-center">
+<span class="text-lg">🧮</span>
+</div>
+<div class="absolute -bottom-2 -left-2 w-12 h-12 bg-yellow-400 rounded-full flex items-center justify-center">
+<span class="text-lg">🧮</span>
+</div>
+</div>
+
+</div>
+<div class="mt-8 text-center">
+  <a href="https://drive.google.com/uc?export=download&id=1-pwAKNB-TMi0Qnuiz1MHO01TGqDRiFUz
+" download="ResolMATH" onclick="gtag('event', 'download', { 
+              event_category: 'software', 
+              event_label: 'ResolMATH v1.0.0' 
+            });"
+     class="inline-block mx-auto bg-green-500 text-white px-6 sm:px-6 py-3 sm:py-4 rounded-lg font-semibold hover:bg-green-600 transition-all duration-300 sm:text-1xl shadow">
+    <i class="fas fa-download mr-2"></i>
+    Télécharger ResolMATH version 1.0.0
+  </a>
+</div>
+
+</div>
+</section>
+<section class="py-12 sm:py-16 lg:py-20 bg-white" id="equipe" data-aos="fade-up" data-aos-duration="1300" data-aos-easing="ease-in-out" data-aos-delay="200" data-aos-once="true">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-12 sm:mb-16">
+<h2 class="text-3xl sm:text-3xl lg:text-4xl font-bold text-gray-800 mb-4 px-4" data-key="teamTitle">Notre équipe</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8 sm:gap-12 lg:gap-16 mb-16 max-w-4xl mx-auto">
+<div class="text-center px-4">
+  <div class="w-32 h-32 sm:w-36 sm:h-36 lg:w-40 lg:h-40 bg-gradient-to-br from-purple-400 to-pink-400 rounded-full mx-auto mb-6 flex items-center justify-center shadow-lg overflow-hidden">
+    <img src="buhashe.jpg" alt="BUHASHE NAMEGABE Victoire" class="w-full h-full object-cover rounded-full">
+  </div>
+  <h3 class="text-xl sm:text-2xl font-bold text-gray-800 mb-3" data-key="">BUHASHE NAMEGABE Victoire</h3>
+  <p class="text-blue-600 font-semibold mb-3 text-base sm:text-lg" data-key="ceoRole">Directeur Général &amp; Visionnaire.</p>
+
+</div>
+
+<div class="text-center px-4">
+ <div class="w-32 h-32 sm:w-36 sm:h-36 lg:w-40 lg:h-40 bg-gradient-to-br from-purple-400 to-pink-400 rounded-full mx-auto mb-6 flex items-center justify-center shadow-lg overflow-hidden">
+    <img src="developermugaruka.jpg" alt="BUHASHE NAMEGABE Victoire" class="w-full h-full object-cover rounded-full">
+  </div>
+<h3 class="text-xl sm:text-2xl font-bold text-gray-800 mb-3" data-key="">Mugaruka Bagaya Gulain</h3>
+<p class="text-blue-600 font-semibold mb-3 text-base sm:text-lg" data-key="viceCeoRole">Vice-Directeur Général.</p>
+
+</div>
+</div>
+<div class="relative">
+<div class="intro text-center mb-8">
+<p class="autre text-2xl font-bold text-gray-800 mb-4" data-key="otherMembers">Autres membres</p>
+<div class="flex justify-center space-x-4">
+<svg class="haut w-8 h-8 text-blue-600 cursor-pointer hover:text-blue-800 transition-colors duration-300 hidden" fill="none" id="upArrow" onclick="hideOtherMembers()" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M19 14l-7-7m0 0l-7 7m7-7v18" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+<svg class="bas w-8 h-8 text-blue-600 cursor-pointer hover:text-blue-800 transition-colors duration-300" fill="none" id="downArrow" onclick="showOtherMembers()" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M5 10l7 7m0 0l7-7m-7 7V3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+<div class="swiper teamSwiper" id="teamCarousel" style="display: none;">
+<div class="swiper-wrapper">
+    <div class="swiper-slide">
+<figure class="text-center px-4 pb-12">
+<div class="w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 bg-gradient-to-br from-orange-500 to-red-600 rounded-full mx-auto mb-4 overflow-hidden shadow-lg">
+<div class="w-full h-full bg-gray-200 flex items-center justify-center">
+<img src="vice-direct.jpg" alt="AKOKO MUNYERENKANA Esther" class="w-full h-full object-cover rounded-full">
+
+</div>
+</div>
+<figcaption>
+<h3 class="nom text-lg sm:text-xl font-bold text-gray-800 mb-2" data-key="estherName">AKOKO MUNYERENKANA Esther</h3>
+<p class="titre text-blue-600 font-semibold mb-6 text-sm sm:text-base" data-key="generalSecretary">Secrétaire Générale.</p>
+</figcaption>
+</figure>
+</div>
+<div class="swiper-slide">
+  <figure class="text-center px-4 pb-12">
+    <div class="w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-full mx-auto mb-4 overflow-hidden shadow-lg">
+      <img src="juridique.jpg" alt="AGANZE NAMEGABE David" class="w-full h-full object-cover rounded-full">
+    </div>
+    <figcaption>
+      <h3 class="nom text-lg sm:text-xl font-bold text-gray-800 mb-2">AGANZE NAMEGABE David</h3>
+      <p class="titre text-blue-600 font-semibold mb-6 text-sm sm:text-base">Directeur Juridique</p>
+    </figcaption>
+  </figure>
+</div>
+
+<div class="swiper-slide">
+<figure class="text-center px-4 pb-12">
+<div class="w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 bg-gradient-to-br from-green-500 to-teal-600 rounded-full mx-auto mb-4 overflow-hidden shadow-lg">
+<div class="w-full h-full bg-gray-200 flex items-center justify-center">
+<img src="web.jpg" alt="NDAGANO BARHAZIGIRANDI Projet" class="w-full h-full object-cover rounded-full">
+
+</div>
+</div>
+<figcaption>
+<h3 class="nom text-lg sm:text-xl font-bold text-gray-800 mb-2" data-key="projetName">NDAGANO BARHAZIGIRANDI Projet</h3>
+<p class="titre text-blue-600 font-semibold mb-6 text-sm sm:text-base" data-key="webDirector">Directeur Web</p>
+</figcaption>
+</figure>
+</div>
+<div class="swiper-slide">
+<figure class="text-center px-4 pb-12">
+<div class="w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 bg-gradient-to-br from-pink-500 to-rose-600 rounded-full mx-auto mb-4 overflow-hidden shadow-lg">
+<div class="w-full h-full bg-gray-200 flex items-center justify-center">
+<img src="mobile-externe.jpg" alt="NDONDE MAHINDUZI Plamedi" class="w-full h-full object-cover rounded-full">
+
+</div>
+</div>
+<figcaption>
+<h3 class="nom text-lg sm:text-xl font-bold text-gray-800 mb-2" data-key="plamediName">NDONDE MAHINDUZI Plamedi</h3>
+<p class="titre text-blue-600 font-semibold mb-6 text-sm sm:text-base" data-key="externalMobilizationDirector">Directeur Mobilisation Externe &amp; Communication</p>
+</figcaption>
+</figure>
+</div>
+<div class="swiper-slide">
+<figure class="text-center px-4 pb-12">
+<div class="w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 bg-gradient-to-br from-orange-500 to-red-600 rounded-full mx-auto mb-4 overflow-hidden shadow-lg">
+<div class="w-full h-full bg-gray-200 flex items-center justify-center">
+<img src="formation.jpg" alt="MUKUBIZA MUNGUAMPIRE Sylvain" class="w-full h-full object-cover rounded-full">
+
+</div>
+</div>
+<figcaption>
+<h3 class="nom text-lg sm:text-xl font-bold text-gray-800 mb-2" data-key="sylvainName">MUKUBIZA MUNGUAMPIRE Sylvain</h3>
+<p class="titre text-blue-600 font-semibold mb-6 text-sm sm:text-base" data-key="trainingDirector">Directeur de Formation</p>
+</figcaption>
+</figure>
+</div>
+<div class="swiper-slide">
+<figure class="text-center px-4 pb-12">
+<div class="w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 bg-gradient-to-br from-orange-500 to-red-600 rounded-full mx-auto mb-4 overflow-hidden shadow-lg">
+<div class="w-full h-full bg-gray-200 flex items-center justify-center">
+<img src="vice-technique.jpg" alt="OMBENI GANYWAMULUME Steven" class="w-full h-full object-cover rounded-full">
+
+</div>
+</div>
+<figcaption>
+<h3 class="nom text-lg sm:text-xl font-bold text-gray-800 mb-2" data-key="stevenName">OMBENI GANYWAMULUME Steven</h3>
+<p class="titre text-blue-600 font-semibold mb-6 text-sm sm:text-base" data-key="viceTrainingDirector">Vice-Directeur de formation</p>
+</figcaption>
+</figure>
+</div>
+<div class="swiper-slide">
+<figure class="text-center px-4 pb-12">
+<div class="w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 bg-gradient-to-br from-orange-500 to-red-600 rounded-full mx-auto mb-4 overflow-hidden shadow-lg">
+<div class="w-full h-full bg-gray-200 flex items-center justify-center">
+<img src="finance.jpg" alt="BULANGALIRE NAMEGABE Espérance" class="w-full h-full object-cover rounded-full">
+
+</div>
+</div>
+<figcaption>
+<h3 class="nom text-lg sm:text-xl font-bold text-gray-800 mb-2" data-key="esperanceName">BULANGALIRE NAMEGABE Espérance</h3>
+<p class="titre text-blue-600 font-semibold mb-6 text-sm sm:text-base" data-key="financeDirector">Directrice de finances</p>
+</figcaption>
+</figure>
+</div>
+
+<div class="swiper-slide">
+<figure class="text-center px-4 pb-12">
+<div class="w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 bg-gradient-to-br from-orange-500 to-red-600 rounded-full mx-auto mb-4 overflow-hidden shadow-lg">
+<div class="w-full h-full bg-gray-200 flex items-center justify-center">
+<img src="developer3.jpg" alt="Plamedi Nzogu Abeli Ngila" class="w-full h-full object-cover rounded-full">
+
+</div>
+</div>
+<figcaption>
+<h3 class="nom text-lg sm:text-xl font-bold text-gray-800 mb-2" data-key="plamediNzoguName">Plamedi Nzogu Abeli Ngila</h3>
+<p class="titre text-blue-600 font-semibold mb-6 text-sm sm:text-base" data-key="developerRole">Développeur Informatique.</p>
+</figcaption>
+</figure>
+</div>
+<div class="swiper-slide">
+<figure class="text-center px-4 pb-12">
+<div class="w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 bg-gradient-to-br from-orange-500 to-red-600 rounded-full mx-auto mb-4 overflow-hidden shadow-lg">
+<div class="w-full h-full bg-gray-200 flex items-center justify-center">
+<img src="developer5.jpg" alt="MURHULA BIRIGANINE Marie-Pascal" class="w-full h-full object-cover rounded-full">
+
+</div>
+</div>
+<figcaption>
+<h3 class="nom text-lg sm:text-xl font-bold text-gray-800 mb-2" data-key="sylvainName">MURHULA BIRIGANINE Marie-Pascal</h3>
+<p class="titre text-blue-600 font-semibold mb-6 text-sm sm:text-base" data-key="developerRole">Développeur Informatique.</p>
+</figcaption>
+</figure>
+</div>
+<div class="swiper-slide">
+<figure class="text-center px-4 pb-12">
+<div class="w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 bg-gradient-to-br from-orange-500 to-red-600 rounded-full mx-auto mb-4 overflow-hidden shadow-lg">
+<div class="w-full h-full bg-gray-200 flex items-center justify-center">
+<img src="murhula.jpg" alt="MURHULA BASHIMBE Jean-Noël" class="w-full h-full object-cover rounded-full">
+
+</div>
+</div>
+<figcaption>
+<h3 class="nom text-lg sm:text-xl font-bold text-gray-800 mb-2" data-key="sylvainName">MURHULA BASHIMBE Jean-Noël</h3>
+<p class="titre text-blue-600 font-semibold mb-6 text-sm sm:text-base" data-key="developerRole">Développeur Informatique.</p>
+</figcaption>
+</figure>
+</div>
+<div class="swiper-slide">
+<figure class="text-center px-4 pb-12">
+<div class="w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 bg-gradient-to-br from-orange-500 to-red-600 rounded-full mx-auto mb-4 overflow-hidden shadow-lg">
+<div class="w-full h-full bg-gray-200 flex items-center justify-center">
+<img src="developer7.jpg" alt="MUNGUAKONKWA NABYAMO Gédéon" class="w-full h-full object-cover rounded-full">
+
+</div>
+</div>
+<figcaption>
+<h3 class="nom text-lg sm:text-xl font-bold text-gray-800 mb-2" data-key="sylvainName">MUNGUAKONKWA NABYAMO Gédéon</h3>
+<p class="titre text-blue-600 font-semibold mb-6 text-sm sm:text-base" data-key="developerRole">Développeur Informatique.</p>
+</figcaption>
+</figure>
+</div>
+<div class="swiper-slide">
+<figure class="text-center px-4 pb-12">
+<div class="w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 bg-gradient-to-br from-orange-500 to-red-600 rounded-full mx-auto mb-4 overflow-hidden shadow-lg">
+<div class="w-full h-full bg-gray-200 flex items-center justify-center">
+<img src="developer2.jpg" alt="KAMUDOSA BAKULIKIRA Christian" class="w-full h-full object-cover rounded-full">
+
+</div>
+</div>
+<figcaption>
+<h3 class="nom text-lg sm:text-xl font-bold text-gray-800 mb-2" data-key="sylvainName">KAMUDOSA BAKULIKIRA Christian</h3>
+<p class="titre text-blue-600 font-semibold mb-6 text-sm sm:text-base" data-key="developerRole">Développeur Informatique.</p>
+</figcaption>
+</figure>
+</div>
+<div class="swiper-slide">
+<figure class="text-center px-4 pb-12">
+<div class="w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 bg-gradient-to-br from-orange-500 to-red-600 rounded-full mx-auto mb-4 overflow-hidden shadow-lg">
+<div class="w-full h-full bg-gray-200 flex items-center justify-center">
+<img src="developer6.jpg" alt="Kamole Lushoka Barthélémy" class="w-full h-full object-cover rounded-full">
+
+</div>
+</div>
+<figcaption>
+<h3 class="nom text-lg sm:text-xl font-bold text-gray-800 mb-2" data-key="sylvainName">Kamole Lushoka Barthélémy</h3>
+<p class="titre text-blue-600 font-semibold mb-6 text-sm sm:text-base" data-key="developerRole">Développeur Informatique.</p>
+</figcaption>
+</figure>
+</div>
+</div>
+
+
+<div class="swiper-pagination mt-6"></div>
+</div>
+<!-- Pause Button -->
+<div class="text-center mt-6" id="pauseButtonContainer" style="display: none;">
+  <button class="pause-btn bg-slate-600 text-white px-6 py-2 rounded-lg text-sm hover:bg-slate-700 transition-colors duration-300 shadow-md" data-key="pause" onclick="toggleAutoplay()">Pause</button>
+</div>
+
+<!-- Join Us Button -->
+<div class="flex justify-center mt-8">
+  <a class="bg-gradient-to-r from-indigo-500 to-purple-600 text-white px-6 py-3 rounded-lg font-semibold text-lg hover:shadow-lg transition-all duration-300 text-center" href="postuler.html" data-key="joinUs">Rejoignez-nous</a>
+</div>
+
+
+
+</div>
+
+</section>
+<section class="py-12 sm:py-16 lg:py-20 bg-gray-50 py-12 sm:py-16 lg:py-20 bg-white" id="contact">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-12 sm:mb-16">
+<h2 class="text-3xl sm:text-3xl lg:text-4xl  font-bold text-gray-800 mb-4 px-4" data-key="contactTitle">Contactez-nous</h2>
+
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+<div class="order-2 lg:order-1">
+<h3 class="text-xl sm:text-2xl font-bold text-gray-800 mb-6 px-4 lg:px-0" data-key="contactInfo">Informations de contact</h3>
+<div class="space-y-4 sm:space-y-6 px-4 lg:px-0">
+<div class="flex items-start sm:items-center">
+<div class="w-10 h-10 sm:w-12 sm:h-12 bg-blue-500 rounded-lg flex items-center justify-center mr-3 sm:mr-4 flex-shrink-0 mt-1 sm:mt-0">
+<svg class="w-5 h-5 sm:w-6 sm:h-6 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<div>
+<h4 class="font-semibold text-gray-800 text-sm sm:text-base" data-key="location">Adresse</h4>
+<p class="text-gray-600 text-sm sm:text-base leading-relaxed" data-key="locationDetail">Bukavu, Sud-Kivu, RDC</p>
+</div>
+</div>
+<div class="flex items-start sm:items-center">
+<div class="w-10 h-10 sm:w-12 sm:h-12 bg-blue-500 rounded-lg flex items-center justify-center mr-3 sm:mr-4 flex-shrink-0 mt-1 sm:mt-0">
+<svg class="w-5 h-5 sm:w-6 sm:h-6 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<div>
+<h4 class="font-semibold text-gray-800 text-sm sm:text-base" data-key="phone">Téléphone</h4>
+<p class="text-gray-600 text-sm sm:text-base leading-relaxed" data-key="phoneDetail">+243 980205709</p>
+</div>
+</div>
+<div class="flex items-start sm:items-center">
+<div class="w-10 h-10 sm:w-12 sm:h-12 bg-blue-500 rounded-lg flex items-center justify-center mr-3 sm:mr-4 flex-shrink-0 mt-1 sm:mt-0">
+<svg class="w-5 h-5 sm:w-6 sm:h-6 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<div>
+<h4 class="font-semibold text-gray-800 text-sm sm:text-base" data-key="email">Email</h4>
+<p class="text-gray-600 text-sm sm:text-base" data-key="emailDetail">vickyworkv@gmail.com</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white p-6 sm:p-8 rounded-xl shadow-lg order-1 lg:order-2">
+<form action="https://formspree.io/f/xblgrneq" class="space-y-4 sm:space-y-6" id="contact-form" method="POST">
+<div>
+<label class="block text-sm font-semibold text-gray-700 mb-2" data-key="nameLabel">Nom</label>
+<input class="w-full px-3 sm:px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent text-sm sm:text-base" data-key="namePlaceholder" id="name" placeholder="Votre Nom" required type="text"/>
+</div>
+<div>
+<label class="block text-sm font-semibold text-gray-700 mb-2" data-key="emailLabel">Email</label>
+<input class="w-full px-3 sm:px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent text-sm sm:text-base" data-key="emailPlaceholder" id="email" placeholder="votre@email.com" required type="email"/>
+</div>
+<div>
+<label class="block text-sm font-semibold text-gray-700 mb-2" data-key="messageLabel">Message</label>
+<textarea class="w-full px-3 sm:px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent text-sm sm:text-base resize-none" data-key="messagePlaceholder" id="message" placeholder="Votre message..." required rows="4"></textarea>
+</div>
+<button class="w-full bg-gradient-to-r from-blue-500 to-blue-600 text-white py-3 px-6 rounded-lg font-semibold hover:shadow-lg transition-all duration-300 text-sm sm:text-base" data-key="sendAMessage" type="submit">
+                            Envoyer le Message
+                        </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-gray-800 text-white py-8 sm:py-12">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-center sm:text-left">
+      <div class="sm:col-span-2 lg:col-span-1">
+        <h4 class="text-lg sm:text-xl font-bold mb-3" data-key="companyName">VickyWork</h4>
+        <p class="text-gray-400 text-sm sm:text-base leading-relaxed" data-key="footerDesc">Votre partenaire de confiance pour une jeunesse innovante et engagée.</p>
+      </div>
+
+      <div>
+        <h4 class="text-base sm:text-lg font-semibold mb-3 sm:mb-4" data-key="company">Fondation</h4>
+        <ul class="space-y-1 text-gray-400 text-sm sm:text-base">
+          <li><a class="hover:text-white transition-colors duration-300 block py-1" data-key="aboutFooter" href="#qui-sommes-nous">À propos</a></li>
+          <li><a class="hover:text-white transition-colors duration-300 block py-1" data-key="careers" href="#vision">Vision</a></li>
+          <li><a class="hover:text-white transition-colors duration-300 block py-1" data-key="teamFooter" href="#equipe">Équipe</a></li>
+          <li><a class="hover:text-white transition-colors duration-300 block py-1" data-key="blog" href="#service">Services</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-base sm:text-lg font-semibold mb-3 sm:mb-4" data-key="donationFooter">Faire un don</h4>
+        <p class="text-gray-400 text-sm sm:text-base mb-2" data-key="donationText">
+          Votre soutien est essentiel pour notre mission.
+        </p>
+        <a href="donner.html" class="bg-white/80 text-gray-900 font-semibold py-2 px-4 rounded-full hover:bg-gray-200 transition-colors duration-300 inline-block" data-key="donateButton">Faire un don</a>
+      </div>
+
+      <div class="sm:col-span-2 lg:col-span-1">
+        <h4 class="text-base sm:text-lg font-semibold mb-3 sm:mb-4" data-key="followUs">Suivez-nous</h4>
+        <div class="flex justify-center sm:justify-start space-x-4 text-white/80 text-xl">
+          <a href="https://www.facebook.com/profile.php?id=61578988877157" target="_blank" aria-label="Facebook" class="hover:text-white transition-colors duration-300">
+            <i class="fab fa-facebook"></i>
+          </a>
+          <a href="https://www.twitter.com/yourprofile" target="_blank" aria-label="Twitter" class="hover:text-white transition-colors duration-300">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="https://www.instagram.com/fondationvickywork?igsh=YzljYTk1ODg3Zg==" target="_blank" aria-label="Instagram" class="hover:text-white transition-colors duration-300">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-gray-700 mt-6 sm:mt-8 pt-6 sm:pt-8 text-center text-gray-400">
+      <p class="text-sm sm:text-base" data-key="copyright">© 2025 VickyWork. Tous droits réservés.</p>
+    </div>
+  </div>
+</footer>
+<a aria-label="Chat on WhatsApp" class="whatsapp-icon" href="https://wa.me/+243980205709" target="_blank">
+<img alt="WhatsApp" src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"/>
+</a>
+<script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Language translations
+        const translations = {
+            fr: {
+                // Header
+                home: "Accueil",
+                about: "Qui sommes-nous",
+                ourProjects: "Nos projets",
+                team: "Notre équipe",
+                contact: "Contact",
+                supporter: "Soutenez-Nous",
+                companyName: "VickyWork",
+                
+                // Hero section
+                heroTitle: "Bienvenue sur le site officiel de <span class='text-gradient'>VickyWork</span>",
+                heroSubtitle: "Explorez, Découvrez, <span class='font-bold text-yellow-300'>  Appréciez</span> nos services ",
+                rotatingTexts: [
+                    "\"Tout seul on va plus vite, ensemble on va plus loin\"",
+                    "\"Une seule main ne peut pas attacher un paquet.\"",
+                    "\"Un enfant qu’on n’éduque pas est un adulte qu’on punit.\"",
+                    "\"La connaissance est une richesse qu’aucun voleur ne peut voler.\"",
+                    "\"L’intelligence collective bâtit les grandes fondations \""
+                ],
+                discoverServices: "Découvrez nos services",
+                
+                // Video section
+                videoTitle: "Découvrez VickyWork en Vidéo",
+                videoSubtitle: "Plongez dans notre univers et découvrez comment nous transformons vos idées en réalité",
+                videoPlaceholderTitle: "Vidéo de présentation",
+                videoPlaceholderSubtitle: "Cliquez pour ouvrir",
+                
+                // About section
+                aboutTitle: "Qui sommes-nous",
+                aboutDesc1: "VickyWork est une fondation spécialisée dans le développement et la diffusion de solutions éducatives innovantes. Sa mission est de promouvoir un apprentissage accessible et de qualité en proposant des logiciels pédagogiques couvrant divers domaines (sciences, langues, mathématiques, développement personnel, etc.), adaptés aux apprenants comme aux formateurs et qui sont en cours de développement pour couvrir de plus en plus des besoins.",
+                aboutDesc2: "La fondation organise également des sessions de formation, des ateliers pratiques et des séminaires, visant à renforcer les compétences des individus et à favoriser leur insertion socioprofessionnelle. Ces activités sont conçues pour répondre spécifiquement aux besoins des jeunes, des adultes, des enseignants et des professionnels en reconversion.",
+                aboutDesc3: "En plaçant les technologies éducatives au cœur de son action, VickyWork œuvre pour une éducation inclusive, interactive et tournée vers les défis du monde contemporain.",
+                ourVisionTitle: "Notre vision",
+                ourVisionDesc: "Faire naître une génération de jeunes transformateurs, autonomes et innovants, capables de changer positivement leur communauté à travers des compétences numériques, une éducation pratique et un entreprenariat responsable.",
+                
+                // Services section
+                servicesTitle: "Nos services",
+                servicesSubtitle: "Nos services sont en cours de développement et visent à répondre efficacement aux besoins des apprenants et formateurs dans un monde en constante évolution.",
+                developmentToolsTitle: "Développement des outils éducatifs numériques",
+                developmentToolsDesc: "Nous travaillons également sur notre tout premier logiciel éducatif, conçu pour les mathématiques. Ce projet représente notre engagement à offrir des solutions à tous, et visant à répondre aux défis de l'apprentissage moderne.",
+                trainingTitle: "Formations, ateliers et séminaires",
+                trainingDesc: "Dans le cadre de nos activités, nous organisons: Des formations pratiques destinées à améliorer les compétences des individus. Des atélieres thématiques pour répondre aux besoins des jeunes, adultes, enseignants et professonnels. Des séminaires interactifs sur l'éducation et le développement personnel. Ces initiatives sont conçues pour renforcer les compétences et favoriser l'insertion socio-professionnelle des bénéficiaires.",
+                socioProfessionalSupportTitle: "Accompagnement à l'insertion socio-professionnelle",
+                socioProfessionalSupportDesc: "Nous œuvrons pour une éducation inclusive et interactive qui permet à nos bénéficiaires de se préparer aux défis professionnels actuels. Nos services sont pensés pour aider:Les jeunes à s'orienter et à développer leurs talentsles adultes et les professionnels en reconversion à acquérir de nouvelles compétences et à se réinsérer sur le marché du travail",
+                readMore: "Lire la suite",
+                
+                // Projects section
+                ourProjectsTitle: "Nos Projets",
+                resolmathDescription: "<span class='text-blue-600 font-extrabold text-xl'>ResolMATH</span>, un projet en cours de développement visant à aider les écoliers, étudiants et passionnés de mathématiques à comprendre et à résoudre, étape par étape, une grande variété de problèmes mathématiques : équations, matrices, trigonométrie et bien plus encore.",
+                resolmathNotification: "Souhaitez-vous être l'un des premiers à être informés du lancement officiel de ResolMath version 1.0.0 en Septembre ?",
+                clickHere: "Cliquez ici",
+                
+                // Team section
+                teamTitle: "Notre équipe",
+    teamSubtitle: "Rencontrez les experts passionnés qui donnent vie à vos projets",
+    ceoRole: "Directeur Général & Visionnaire.",
+    ceoDesc: "Représentant légal, supervise les départements et coordonne les projets de la fondation.",
+    viceCeoRole: "Vice-Directeur Général.",
+    viceCeoDesc: "Appuie la direction, supervise l’administration et assure la continuité des projets.",
+    otherMembers: "Autres membres",
+    joinUs: "Rejoignez-nous",
+    legalDirector: "Directeur Juridique",
+    webDirector: "Directeur Web",
+    externalMobilizationDirector: "Directeur Mobilisation Externe & Communication",
+    trainingDirector: "Directeur de Formation",
+    viceTrainingDirector: "Vice-Directeur de formation",
+    financeDirector: "Directrice de finances",
+    generalSecretary: "Secrétaire Générale.",
+    developerRole: "Développeur Informatique.",
+     pause: "Pause",
+    internalCommunicationDirector: "Directeur Mobilisation Interne & Communication",
+
+
+                // Contact section
+                contactTitle: "Contactez-nous",
+                contactSubtitle: "Prêt à démarrer votre projet ? Parlons-en ensemble",
+                contactInfo: "Informations de contact",
+                location: "Adresse",
+                locationDetail: "Bukavu, Sud-Kivu, RDC",
+                phone: "Téléphone",
+                phoneDetail: "+243 980205709",
+                email: "Email",
+                emailDetail: "vickyworkv@gmail.com",
+                nameLabel: "Nom",
+                namePlaceholder: "Votre Nom",
+                emailLabel: "Email",
+                emailPlaceholder: "votre@email.com",
+                messageLabel: "Message",
+                messagePlaceholder: "Votre message...",
+                sendAMessage: "Envoyer le Message",
+
+                // Footer
+                footerDesc: "Votre partenaire de confiance pour une jeunesse innonvante et engagée.",
+                servicesFooter: "Services",
+                consultation: "Consultation",
+                development: "Développement",
+                support: "Supportez-nous",
+                training: "Formation",
+                company: "Fondation",
+                aboutFooter: "À propos",
+                teamFooter: "Équipe",
+                careers: "Vision",
+                blog: "Services",
+                followUs: "Suivez-nous",
+                donationFooter: "Faire un don",
+
+donationText: " Votre soutien est essentiel pour notre mission.",
+
+donateButton: "Faire un don",
+                copyright: "© 2025 VickyWork. Tous droits réservés."
+            },
+            en: {
+                // Header
+                home: "Home",
+                about: "About Us",
+                ourProjects: "Our Projects",
+                team: "Our Team",
+                contact: "Contact",
+                supporter: "Support Us",
+                companyName: "VickyWork",
+                
+                // Hero section
+                heroTitle: "Welcome to the official website of <span class='text-gradient'>VickyWork</span>",
+                heroSubtitle: "Explore, Discover, <span class='font-bold text-yellow-300'>Enjoy</span> our  services",
+                rotatingTexts: [
+                    "\"Alone we go faster, together we go further\"",
+                    "\"A single hand cannot tie a package.\"",
+                    "\"A child who is not educated is an adult who is punished.\"",
+                    "\"Knowledge is a wealth that no thief can steal.\"",
+                    "\"Collective intelligence builds great foundations \""
+                ],
+                discoverServices: "Discover Our Services",
+                
+                // Video section
+                videoTitle: "Discover VickyWork in Video",
+                videoSubtitle: "Dive into our universe and discover how we turn your ideas into reality",
+                videoPlaceholderTitle: "Presentation Video",
+                videoPlaceholderSubtitle: "Click to play",
+                
+                // About section
+                aboutTitle: "About Us",
+                aboutDesc1: "VickyWork is a foundation specializing in the development and dissemination of innovative educational solutions. Its mission is to promote accessible and quality learning by providing educational software covering various fields (sciences, languages, mathematics, personal development, etc.), suitable for both learners and trainers and are in the process of being developed to cover more and more needs.",
+                aboutDesc2: "The foundation also organizes training sessions, practical workshops, and seminars, aimed at strengthening individuals' skills and promoting their socio-professional integration. These activities are designed to specifically meet the needs of young people, adults, teachers, and professionals in retraining.",
+                aboutDesc3: "By placing educational technologies at the heart of its action, VickyWork works for an inclusive, interactive, and education oriented towards the challenges of the contemporary world.",
+                ourVisionTitle: "Our Vision",
+                ourVisionDesc: "To bring about a generation of young transformers, autonomous and innovative, capable of positively changing their community through digital skills, practical education and responsible entrepreneurship.",
+                
+                // Services section
+                servicesTitle: "Our Services",
+                servicesSubtitle: "Our services are under development and aim to effectively meet the needs of learners and trainers in a constantly evolving world.",
+                developmentToolsTitle: "Development of digital educational tools",
+                developmentToolsDesc: "We are also working on our first educational software, designed for mathematics. This project represents our commitment to offering solutions to everyone, and aiming to meet the challenges of modern learning.",
+                trainingTitle: "Training, workshops and seminars",
+                trainingDesc: "Within the framework of our activities, we organize: Practical training sessions designed to improve individuals' skills. Thematic workshops to meet the needs of young people, adults, teachers, and professionals.Interactive seminars on education and personal development. These initiatives are designed to strengthen skills and promote the socio-professional integration of beneficiaries.",
+                socioProfessionalSupportTitle: "Socio-Professional Integration Support",
+                socioProfessionalSupportDesc: "We strive for an inclusive and interactive education that prepares our beneficiaries for current professional challenges. Our services are designed to help:Young people to find their way and develop their talentsAdults and professionals in retraining to acquire new skills and re-enter the job market.",
+                readMore: "Read more",
+                
+                // Projects section
+                ourProjectsTitle: "Our Projects",
+                resolmathDescription: "<span class='text-blue-600 font-extrabold text-xl'>ResolMATH</span>, a project under development aimed at helping pupils, students and math enthusiasts to understand and solve, step by step, a wide variety of mathematical problems: equations, matrices, trigonometry and much more.",
+                resolmathNotification: "Would you like to be one of the first to be informed of the official launch of ResolMath version 1.0.0 in September?",
+                clickHere: "Click here",
+                
+                // Team section
+               teamTitle: "Our Team",
+    teamSubtitle: "Meet the passionate experts who bring your projects to life",
+    ceoRole: "General Director & Visionary.",
+    ceoDesc: "Legal representative, oversees departments and coordinates the foundation's projects.",
+    viceCeoRole: "Deputy Director General.",
+    viceCeoDesc: "Supports management, oversees administration, and ensures the continuity of projects.",
+    otherMembers: "Other members",
+    joinUs: "Join us",
+    legalDirector: "Legal Director",
+    webDirector: "Web Director",
+    externalMobilizationDirector: "External Mobilization & Communication Director",
+    trainingDirector: "Training Director",
+    viceTrainingDirector: "Vice Training Director",
+    financeDirector: "Finance Director",
+    generalSecretary: "General Secretary.",
+    developerRole: "Software Developer.",
+     pause: "Pause",
+    internalCommunicationDirector: "Internal Mobilization & Communication Director",
+                  
+                // Contact section
+                contactTitle: "Contact Us",
+                contactSubtitle: "Ready to start your project? Let's talk about it together",
+                contactInfo: "Contact Information",
+                location: "Location",
+                locationDetail: "Bukavu, South-Kivu, DRC",
+                phone: "Phone",
+                phoneDetail: "+243 980205709",
+                email: "Email",
+                emailDetail: "vickyworkv@gmail.com",
+                nameLabel: "Name",
+                namePlaceholder: "Your Name",
+                emailLabel: "Email",
+                emailPlaceholder: "your@email.com",
+                messageLabel: "Message",
+                messagePlaceholder: "Your message...",
+                sendAMessage: "Send Message",
+
+                // Footer
+                footerDesc: "Your trusted partner for innovative and engaged youth.",
+                servicesFooter: "Services",
+                consultation: "Consultation",
+                development: "Development",
+                support: "Support",
+                training: "Training",
+                company: "Foundation",
+                aboutFooter: "About",
+                teamFooter: "Team",
+                careers: "Vision",
+                blog: "Services",
+                followUs: "Follow Us",
+                donationFooter: "Make a donation",
+
+donationText: "Your support is essential to our mission.",
+
+donateButton: "Donate",
+                copyright: "© 2025 VickyWork. All rights reserved."
+            },
+            es: {
+                // Header
+                home: "Inicio",
+                about: "Quiénes somos",
+                ourProjects: "Nuestros proyectos",
+                team: "Nuestro Equipo",
+                contact: "Contacto",
+                supporter: "Apóyanos",
+                companyName: "VickyWork",
+                
+                // Hero section
+                heroTitle: "Bienvenido al sitio oficial de <span class='text-gradient'>VickyWork</span>",
+                heroSubtitle: "Explora, Descubre, <span class='font-bold text-yellow-300'>Disfruta</span> de nuestros servicios",
+                rotatingTexts: [
+                    "\"Solo vamos más rápido, juntos llegamos más lejos\"",
+                    "\"Una sola mano no puede atar un paquete.\"",
+                    "\"Un niño que no se educa es un adulto que se castiga.\"",
+                    "\"El conocimiento es una riqueza que ningún ladrón puede robar.\"",
+                    "\"La inteligencia colectiva construye grandes cimientos \""
+                ],
+                discoverServices: "Descubre nuestros servicios",
+                
+                // Video section
+                videoTitle: "Descubre VickyWork en Video",
+                videoSubtitle: "Sumérgete en nuestro universo y descubre cómo convertimos tus ideas en realidad",
+                videoPlaceholderTitle: "Video de presentación",
+                videoPlaceholderSubtitle: "haz clic para jugar",
+                
+                // About section
+                aboutTitle: "Quiénes somos",
+                aboutDesc1: "VickyWork es una fundación especializada en el desarrollo y la difusión de soluciones educativas innovadoras. Su misión es promover un aprendizaje accesible y de calidad al ofrecer software educativo que abarca diversos campos (ciencias, idiomas, matemáticas, desarrollo personal, etc.), adecuado tanto para estudiantes como para formadores y que están en proceso de desarrollo para cubrir cada vez más necesidades.",
+                aboutDesc2: "La fundación también organiza sesiones de formación, talleres prácticos y seminarios, con el objetivo de fortalecer las habilidades de las personas y promover su inserción socioprofesional. Estas actividades están diseñadas para satisfacer específicamente las necesidades de jóvenes, adultos, profesores y profesionales en reconversión.",
+                aboutDesc3: "Al colocar las tecnologías educativas en el centro de su acción, VickyWork trabaja por una educación inclusiva, interactiva y orientada a los desafíos del mundo contemporáneo.",
+                ourVisionTitle: "Nuestra visión",
+                ourVisionDesc: "Crear una generación de jóvenes transformadores, autónomos e innovadores, capaces de cambiar positivamente su comunidad a través de habilidades digitales, educación práctica y emprendimiento responsable.",
+                
+                // Services section
+                servicesTitle: "Nuestros Servicios",
+                servicesSubtitle: "Nuestros servicios están en desarrollo y tienen como objetivo satisfacer eficazmente las necesidades de estudiantes y formadores en un mundo en constante evolución.",
+                developmentToolsTitle: "Desarrollo de herramientas educativas digitales",
+                developmentToolsDesc: "También estamos trabajando en nuestro primer software educativo, diseñado para las matemáticas. Este proyecto representa nuestro compromiso de ofrecer soluciones a todos, y con el objetivo de abordar los desafíos del aprendizaje moderno.",
+                trainingTitle: "Formations, talleres y seminares",
+                trainingDesc: "En el marco de nuestras actividades, organizamos: Sesiones de formación práctica diseñadas para mejorar las habilidades de las personas. Talleres temáticos para satisfacer las necesidades de jóvenes, adultos, profesores y profesionales.Seminarios interactivos sobre educación y desarrollo personal. Estas iniciativas están diseñadas para fortalecer las habilidades y promover la inserción socio-profesional de los beneficiarios.",
+                socioProfessionalSupportTitle: "Apoyo a la inserción socio-profesional",
+                socioProfessionalSupportDesc: "Nos esforzamos por una educación inclusiva e interactiva que prepare a nuestros beneficiarios para los desafíos profesionales actuales. Nuestros servicios están diseñados para ayudar a:Jóvenes a encontrar su camino y desarrollar sus talentosAdultos y profesionales en reconversión a adquirir nuevas habilidades y reinsertarse en el mercado laboral.",
+                readMore: "Leer más",
+                
+                // Projects section
+                ourProjectsTitle: "Nuestros Proyectos",
+                resolmathDescription: "<span class='text-blue-600 font-extrabold text-xl'>ResolMATH</span>, un proyecto en desarrollo destinado a ayudar a escolares, estudiantes y entusiastas de las matemáticas a comprender y resolver, paso a paso, una gran variedad de problemas matemáticos: ecuaciones, matrices, trigonométrie y mucho más.",
+                resolmathNotification: "¿Le gustaría ser uno de los primeros en ser informado del lanzamiento oficial de ResolMath versión 1.0.0 en septiembre?",
+                clickHere: "Haz clic aquí",
+                
+                // Team section
+                eamTitle: "Nuestro Equipo",
+    teamSubtitle: "Conoce a los expertos apasionados que dan vida a tus proyectos",
+    ceoRole: "Director General y Visionario.",
+    ceoDesc: "Representante legal, supervisa los departamentos y coordina los proyectos de la fundación.",
+    viceCeoRole: "Director General Adjunto.",
+    viceCeoDesc: "Apoya a la dirección, supervisa la administración y garantiza la continuidad de los proyectos.",
+    otherMembers: "Otros miembros",
+    joinUs: "Únete a nosotros",
+    legalDirector: "Director Jurídico",
+    webDirector: "Director Web",
+    externalMobilizationDirector: "Director de Movilización Externa y Comunicación",
+    trainingDirector: "Director de Formación",
+    viceTrainingDirector: "Vice-Director de formación",
+    financeDirector: "Directora de Finanzas",
+    generalSecretary: "Secretaria General.",
+      pause: "Pausa",
+    developerRole: "Desarrollador de Software.",
+    internalCommunicationDirector: "Director de Movilización Interna y Comunicación",
+
+                // Contact section
+                contactTitle: "Contáctanos",
+                contactSubtitle: "Listo para comenzar tu proyecto? Hablemos de ello juntos",
+                contactInfo: "Información de contacto",
+                location: "Ubicación",
+                locationDetail: "Bukavu, Kivu del Norte, RDC",
+                phone: "Teléfono",
+                phoneDetail: "+243 980205709",
+                email: "Email",
+                emailDetail: "vickyworkv@gmail.com",
+                nameLabel: "Nombre",
+                namePlaceholder: "Tu Nombre",
+                emailLabel: "Email",
+                emailPlaceholder: "tu@email.com",
+                messageLabel: "Mensaje",
+                messagePlaceholder: "Tu mensaje...",
+                sendAMessage: "Enviar Mensaje",
+                
+                // Footer
+                footerDesc: "Su socio de confianza para jóvenes innovadores y comprometidos.",
+                servicesFooter: "Servicios",
+                consultation: "Consultoría",
+                development: "Desarrollo",
+                support: "Soporte",
+                training: "Formación",
+                company: "fundación",
+                aboutFooter: "Acerca de",
+                teamFooter: "Equipo",
+                careers: "visión",
+                blog: "servicios",
+                followUs: "Síguenos",
+                donationFooter: "Haz una donación",
+donationText: "Tu apoyo es esencial para nuestra misión.",
+donateButton: "Donar",
+                copyright: "© 2025 VickyWork. Todos los derechos reservados."
+            }
+        };
+
+        // Language switching functionality
+        let currentTextIndex = 0;
+        let rotationInterval = null;
+        let textElement = document.getElementById("rotating-text");
+
+        function setInitialText(lang) {
+            const originalText = translations[lang].heroSubtitle;
+            textElement.innerHTML = originalText;
+            textElement.classList.remove("fade-out", "fade-in");
+            currentTextIndex = 0;
+        }
+
+        function rotateHeroText() {
+            const lang = localStorage.getItem('selectedLanguage') || 'fr';
+            const texts = translations[lang].rotatingTexts;
+
+            if (currentTextIndex === 0) {
+                // This is the first rotation, so we need to wait for the first text to be displayed
+                // Then we start the animation and set the first rotating text
+                textElement.classList.add("fade-out");
+                setTimeout(() => {
+                    textElement.textContent = texts[0];
+                    textElement.classList.remove("fade-out");
+                    textElement.classList.add("fade-in");
+                    setTimeout(() => {
+                        textElement.classList.remove("fade-in");
+                    }, 1500);
+                    currentTextIndex = 1;
+                }, 1500);
+            } else {
+                // Subsequent rotations with fade effect
+                textElement.classList.add("fade-out");
+                setTimeout(() => {
+                    const textIndex = (currentTextIndex - 1) % texts.length;
+                    textElement.textContent = texts[textIndex];
+                    
+                    textElement.classList.remove("fade-out");
+                    textElement.classList.add("fade-in");
+                    
+                    setTimeout(() => {
+                        textElement.classList.remove("fade-in");
+                    }, 1500);
+                    
+                    currentTextIndex = (currentTextIndex + 1) % (texts.length + 1);
+                }, 1500);
+            }
+        }
+
+        function switchLanguage(lang) {
+            const t = translations[lang];
+            
+            document.documentElement.lang = lang;
+            
+            document.querySelectorAll('[data-key]').forEach(element => {
+                const key = element.getAttribute('data-key');
+                if (key && t[key]) {
+                    if (key === 'heroTitle' || key === 'resolmathDescription') {
+                        element.innerHTML = `${t[key]}`;
+                    } else if (key === 'heroSubtitle') {
+                        // Handled separately by the rotation function
+                    } else if (element.tagName === 'INPUT' || element.tagName === 'TEXTAREA') {
+                        element.placeholder = t[key];
+                    } else {
+                        element.textContent = t[key];
+                    }
+                }
+            });
+            
+            // Handle form labels and button text separately
+            const formLabels = {
+                nameLabel: document.querySelector('label[data-key="nameLabel"]'),
+                emailLabel: document.querySelector('label[data-key="emailLabel"]'),
+                messageLabel: document.querySelector('label[data-key="messageLabel"]')
+            };
+            
+            if (formLabels.nameLabel) formLabels.nameLabel.textContent = t.nameLabel;
+            if (formLabels.emailLabel) formLabels.emailLabel.textContent = t.emailLabel;
+            if (formLabels.messageLabel) formLabels.messageLabel.textContent = t.messageLabel;
+
+            const sendButton = document.querySelector('button[type="submit"]');
+            if (sendButton) {
+                sendButton.textContent = t.sendAMessage;
+            }
+
+            // Reset and start the rotation with the initial text first
+            if (rotationInterval) {
+                clearInterval(rotationInterval);
+            }
+            setInitialText(lang);
+            rotationInterval = setInterval(rotateHeroText, 12000);
+
+            localStorage.setItem('selectedLanguage', lang);
+        }
+
+        // Language selector functionality
+        document.querySelectorAll('select').forEach(select => {
+            select.addEventListener('change', function(e) {
+                const selectedLang = e.target.value;
+                switchLanguage(selectedLang);
+                
+                document.querySelectorAll('select').forEach(otherSelect => {
+                    otherSelect.value = selectedLang;
+                });
+            });
+        });
+
+        // Load saved language on page load, defaulting to French
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedLang = localStorage.getItem('selectedLanguage') || 'fr';
+            document.querySelectorAll('select').forEach(select => {
+                select.value = savedLang;
+            });
+            switchLanguage(savedLang);
+        });
+
+        // Video playback functionality
+        const videoPlaceholder = document.getElementById('video-placeholder');
+        const presentationVideo = document.getElementById('presentation-video');
+
+        if (videoPlaceholder && presentationVideo) {
+            videoPlaceholder.addEventListener('click', () => {
+                videoPlaceholder.style.display = 'none';
+                presentationVideo.style.display = 'block';
+                presentationVideo.play();
+            });
+        }
+
+        // Team carousel functionality (corrected)
+        const teamCarousel = document.getElementById('teamCarousel');
+        const downArrow = document.getElementById('downArrow');
+        const upArrow = document.getElementById('upArrow');
+        const pauseButtonContainer = document.getElementById('pauseButtonContainer');
+
+        let teamSwiper = null;
+
+        function initializeSwiper() {
+            if (!teamSwiper) {
+                teamSwiper = new Swiper('.teamSwiper', {
+                    slidesPerView: 1,
+                    spaceBetween: 30,
+                    pagination: {
+                        el: '.swiper-pagination',
+                        clickable: true,
+                    },
+                    autoplay: {
+                        delay: 3000,
+                        disableOnInteraction: false,
+                        pauseOnMouseEnter: true,
+                    },
+                    loop: true,
+                    breakpoints: {
+                        640: {
+                            slidesPerView: 2,
+                            spaceBetween: 20,
+                        },
+                        1024: {
+                            slidesPerView: 3,
+                            spaceBetween: 30,
+                        },
+                    },
+                });
+
+                teamSwiper.on('autoplayPause', () => {
+                    const pauseBtn = pauseButtonContainer.querySelector('.pause-btn');
+                    if (pauseBtn) {
+                        pauseBtn.textContent = translations[localStorage.getItem('selectedLanguage') || 'fr'].pause;
+                        
+                    }
+                });
+
+                teamSwiper.on('autoplayResume', () => {
+                    const pauseBtn = pauseButtonContainer.querySelector('.pause-btn');
+                    if (pauseBtn) {
+                        pauseBtn.textContent = translations[localStorage.getItem('selectedLanguage') || 'fr'].pause;
+                    }
+                });
+            }
+        }
+
+        function showOtherMembers() {
+            teamCarousel.style.display = 'block';
+            downArrow.classList.add('hidden');
+            upArrow.classList.remove('hidden');
+            pauseButtonContainer.style.display = 'block';
+            initializeSwiper();
+            if (teamSwiper) {
+                teamSwiper.autoplay.start();
+            }
+        }
+
+        function hideOtherMembers() {
+            if (teamSwiper) {
+                teamSwiper.autoplay.stop();
+            }
+            teamCarousel.style.display = 'none';
+            downArrow.classList.remove('hidden');
+            upArrow.classList.add('hidden');
+            pauseButtonContainer.style.display = 'none';
+        }
+
+        function toggleAutoplay() {
+            if (teamSwiper.autoplay.running) {
+                teamSwiper.autoplay.stop();
+            } else {
+                teamSwiper.autoplay.start();
+            }
+        }
+        // tailwind.config.js
+module.exports = {
+  theme: {
+    extend: {
+      fontFamily: {
+        inter: ['Inter', 'sans-serif'],
+      },
+    },
+  },
+}
+
+    </script>
+<script src="contacts.js"></script>
+<style>
+    .scrolled-header {
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(20px);
+        box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    /* A semi-transparent border to match the blur effect */
+    }
+</style>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const header = document.getElementById('main-header');
+        const navLinks = document.querySelectorAll('#main-header nav a');
+        const mobileLinks = document.querySelectorAll('#mobile-menu a');
+        const desktopLangSelect = document.getElementById('desktop-lang-select');
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                // Add the custom scrolled header class
+                header.classList.add('scrolled-header');
+                
+                // Change nav link text color
+                navLinks.forEach(link => {
+                    if (!link.classList.contains('bg-gradient-to-r')) {
+                        link.classList.remove('text-white');
+                        link.classList.add('text-gray-700');
+                    }
+                });
+
+                // Change mobile menu button color
+                mobileMenuBtn.classList.remove('text-white');
+                mobileMenuBtn.classList.add('text-gray-700');
+
+                // Change desktop language select style
+                desktopLangSelect.classList.remove('bg-white/10', 'border-white', 'text-white');
+                desktopLangSelect.classList.add('bg-gray-100', 'border-gray-300', 'text-gray-700');
+
+            } else {
+                // Remove the custom scrolled header class
+                header.classList.remove('scrolled-header');
+
+                // Revert nav link text color
+                navLinks.forEach(link => {
+                    if (!link.classList.contains('bg-gradient-to-r')) {
+                        link.classList.remove('text-gray-700');
+                        link.classList.add('text-white');
+                    }
+                });
+
+                // Revert mobile menu button color
+                mobileMenuBtn.classList.remove('text-gray-700');
+                mobileMenuBtn.classList.add('text-white');
+                
+                // Revert desktop language select style
+                desktopLangSelect.classList.remove('bg-gray-100', 'border-gray-300', 'text-gray-700');
+                desktopLangSelect.classList.add('bg-gray-100', 'border-gray-300', 'text-gray-700');
+            }
+        });
+    });
+</script>
+<script>
+  AOS.init();
+</script>
+<script>
+function downloadFile(event) {
+    event.preventDefault(); // prevent default navigation
+    const url = event.currentTarget.href;
+    fetch(url)
+      .then(resp => resp.blob())
+      .then(blob => {
+          const link = document.createElement('a');
+          link.href = URL.createObjectURL(blob);
+          link.download = 'ResolMATH.exe';
+          document.body.appendChild(link);
+          link.click();
+          link.remove();
+      });
+}
+</script>
+</body>
+</html>
